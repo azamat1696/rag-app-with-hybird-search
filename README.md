@@ -5,7 +5,7 @@
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white">
   <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-vectors-DC382C">
   <img alt="Ollama" src="https://img.shields.io/badge/Ollama-local%20LLM-111111">
-</p>
+</p> 
 
 Local retrieval-augmented generation over PDFs. Upload a document, chunk and embed it, then answer questions from a mix of vector search and keyword search.
 
@@ -13,7 +13,7 @@ The companion chat UI lives in a separate project and talks to this API on `http
 
 ## What it does
 
-1. Accepts a PDF.
+1. Accepts a PDF. It will be stored in the `uploads` directory.
 2. Converts and chunks it with Docling.
 3. Embeds each chunk with Ollama `nomic-embed-text`.
 4. Stores vectors and text in Qdrant.
